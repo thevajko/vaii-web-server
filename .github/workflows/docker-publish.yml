@@ -38,6 +38,7 @@ jobs:
         php-version:
           - "8.4"
           - "8.5"
+          - "8.6"
         include:
           - platform: linux/amd64
             runner: ubuntu-24.04
@@ -116,7 +117,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php-version: ['8.4', '8.5']
+        php-version: ['8.4', '8.5', '8.6']
     needs:
       - build
     steps:

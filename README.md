@@ -13,6 +13,9 @@ Differences from the base [php](https://hub.docker.com/_/php) image:
 * `latest` and `main` point to version `8.5`
 * `8.4` is based on `php:8.4-apache`
 * `8.5` is based on `php:8.5-apache`
+* `8.6` is based on `php:8.6-apache` (used by the version 4 of the Vaííčko framework). Its image has no `pecl`, Xdebug is
+  built from its source code (the version in `XDEBUG_VERSION` in the `Dockerfile`, at the moment `3.6.0alpha1`, the first
+  one supporting PHP 8.6), and the extension `mbstring` is installed in addition
 
 ### Historical versions (no longer maintained)
 
