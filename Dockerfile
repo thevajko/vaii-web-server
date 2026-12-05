@@ -6,6 +6,10 @@ ENV APACHE_DOCUMENT_ROOT /var/www/html
 
 RUN sed -ri -e 's!/var/www/html!${APACHE_DOCUMENT_ROOT}!g' /etc/apache2/sites-available/*.conf
 
+# mod_headers: .htaccess files can set HTTP headers (e.g. X-Content-Type-Options and Content-Security-Policy for uploaded
+# files in public/uploads of the Vaííčko framework). Without it, "<IfModule mod_headers.c>" blocks are silently skipped.
+RUN a2enmod headers
+
 RUN apt-get update
 
 #Install xdebug

@@ -5,7 +5,8 @@ This repository defines a Docker image with PHP for teaching the VAII course at 
 Differences from the base [php](https://hub.docker.com/_/php) image:
 
 * `xdebug` installed and configured on port _9003_
-* Installed extensions: `pdo_mysql`, `intl`
+* Installed extensions: `pdo_mysql`, `intl`, `gd`
+* Apache module `headers` enabled, so `.htaccess` files can set HTTP headers (`Header set ...`)
 
 ## Available versions
 
